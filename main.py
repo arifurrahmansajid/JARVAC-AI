@@ -10,6 +10,8 @@ import datetime
 
 
 
+import utils.transport
+import utils.session
 def say(text):
     engine = pyttsx3.init()
     engine.say(text)
